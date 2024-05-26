@@ -1,4 +1,4 @@
-Certainly! Here's the content formatted nicely in markdown:
+
 
 ---
 
