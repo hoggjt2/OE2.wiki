@@ -13,4 +13,3 @@ This wiki is designed to assist with completing tasks within the Operations Engi
 
 ---
 
-You can copy and paste this markdown into your preferred editor or platform that supports markdown rendering.
